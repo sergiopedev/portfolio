@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Sergio Perelló · Full Stack Developer</title>
+  <meta name="description"
+    content="Mi portfolio personal, soy un desarrollador Full Stack estudiante de ciberseguridad.">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/src/styles/main.css">
+</head>
+
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="#top" aria-label="Sergio Perelló, inicio">sergio<span>.</span>dev</a>
+      <nav class="links" aria-label="Principal">
+        <a href="#proyectos">Proyectos</a><a href="#stack">Stack</a><a href="#radar">Radar Tech</a><a href="#trayectoria">Trayectoria</a><a href="#about">Sobre mí</a>
+      </nav>
+      <div class="nav-cta">
+        <a class="btn" href="https://github.com/sergiopedev" rel="noopener" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.23 2.76.12 3.05.74.81 1.18 1.83 1.18 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5Z" />
+          </svg>
+          <span>GitHub</span>
+        </a>
+        <!--<a class="btn primary" href="/cv-sergio-perello.pdf" download>Descargar CV</a>-->
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="wrap" id="top">
+      <div class="hero">
+        <div>
+          <p class="status rise"><span class="dot" aria-hidden="true"></span>Disponible para nuevos proyectos</p>
+          <h1 class="rise">Sergio Perelló<br>Full Stack Developer</h1>
+          <p class="lead rise">Diseño y construyo proyectos personales <strong>con mucha pasión y atención al
+              detalle</strong>. Del modelo de datos a la interfaz, con diversas tecnologías siempre buscando la más
+            adecuada.</p>
+          <div class="actions rise">
+            <a class="btn primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="#about">Contactar</a>
+          </div>
+        </div>
+        <div class="code rise" aria-hidden="true">
+          <div class="code-bar"><i></i><i></i><i></i><span style="margin-left:.5rem">perfil.ts</span></div>
+          <pre><span class="k">const</span> sergio = {
+  rol: <span class="s">"Full Stack"</span>,
+  stack: [<span class="s">"TypeScript"</span>, <span class="s">"Java"</span>,
+          <span class="s">"RESTful"</span>, <span class="s">"MySQL"</span>],
+  enfoque: <span class="s">"rendimiento + escalabilidad"</span>,
+  ubicacion: <span class="s">"Mallorca, ES"</span>,
+  disponible: <span class="k">true</span>,
+};</pre>
+        </div>
+      </div>
+    </div>
+
+    <section id="proyectos" aria-labelledby="h-proy">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-proy">Proyecto en curso actual</h2>
+        </div>
+        <div class="bento">
+          <article class="card proj gm">
+            <h3>GasMap: el mapa de precios de las gasolineras españolas</h3>
+            <p class="gm-lead">Los españoles estamos cansados de tener que adivinar el precio al que está la gasolina. GasMap localiza las gasolineras más baratas cerca de ti y calcula si de verdad compensa ir hasta ellas, con los precios oficiales del Ministerio.</p>
+
+            <figure>
+              <a href="/img/gasmap/gasmap-mapa.webp" target="_blank" rel="noopener">
+                <img src="/img/gasmap/gasmap-mapa.webp" width="2559" height="1310" loading="lazy"
+                  alt="GasMap mostrando 62 gasolineras en 10 km alrededor de Palma, con los precios sobre el mapa y los filtros a la izquierda">
+              </a>
+              <figcaption>Búsqueda de Gasolina 95 en 10 km alrededor de Palma. Pulsa para ampliar.</figcaption>
+            </figure>
+
+            <p>Escribes un municipio, provincia o código postal (o usas tu ubicación) y ves de un vistazo el precio mínimo, la media de la zona y el ahorro máximo. En el mapa, el color indica si una estación es barata, media o cara, y las que están muy juntas se agrupan.</p>
+
+            <div class="gm-row">
+              <img src="/img/gasmap/gasmap-filtros.webp" width="439" height="436" loading="lazy"
+                alt="Filtros de carburante, radio, orden, marca y apertura 24 horas">
+              <div>
+                <h4>Filtros</h4>
+                <dl>
+                  <dt>Carburante</dt><dd>Gasolina 95 E5 y 98 E5, Gasóleo A y Premium, o GLP.</dd>
+                  <dt>Radio</dt><dd>5, 10, 25 o 50 km alrededor del punto buscado.</dd>
+                  <dt>Orden</dt><dd>Por ahorro neto, precio o distancia.</dd>
+                  <dt>Marca</dt><dd>Todas o una en concreto, desde las grandes petroleras hasta las low cost y los supermercados.</dd>
+                  <dt>Solo 24 horas</dt><dd>Oculta las estaciones que cierran en algún momento del día.</dd>
+                </dl>
+              </div>
+            </div>
+
+            <div class="gm-row">
+              <img src="/img/gasmap/gasmap-ahorro.webp" width="439" height="282" loading="lazy"
+                alt="Calculadora de ahorro real con litros, consumo y tipo de distancia">
+              <div>
+                <h4>Ahorro real</h4>
+                <p>La más barata no siempre es la que más conviene. Indicas cuántos litros vas a repostar y cuánto consume tu vehículo, y GasMap resta al ahorro lo que cuesta el desvío. La distancia se puede estimar por carretera (línea recta × 1,3) o en línea recta.</p>
+              </div>
+            </div>
+
+            <div class="gm-row">
+              <img src="/img/gasmap/gasmap-estaciones.webp" width="439" height="355" loading="lazy"
+                alt="Lista de estaciones con precio, distancia, ahorro neto y recomendación">
+              <div>
+                <h4>Lista de estaciones</h4>
+                <p>Cada resultado muestra dirección, distancia, precio y ahorro neto, con un veredicto: «Compensa» o «Mejor una más cercana», indicando cuál.</p>
+              </div>
+            </div>
+
+            <p class="impact"><b>Impacto</b>Decidir dónde repostar con datos, no a ojo.<br><i><small>también generar algún que otro "te lo dije"</small></i></p>
+            <ul class="tags" aria-label="Tecnologías">
+              <li class="tag">Next.js</li>
+              <li class="tag">TypeScript</li>
+              <li class="tag">Tailwind CSS</li>
+              <li class="tag">Leaflet</li>
+            </ul>
+          </article>
+        </div>
+        <div class="demos-head">
+          <h3>Demos en vivo</h3>
+          <p>Se ejecutan en tu navegador y solo se cargan cuando las inicias.</p>
+        </div>
+        <div class="demos">
+          <article class="card demo" data-island="visual-calculator">
+            <h4>Calculadora visual paso a paso</h4>
+            <p>Suma, resta, multiplicación, división y raíces cuadradas explicadas con animaciones, como en una pizarra.</p>
+            <div class="demo-stage" data-stage>
+              <div class="demo-preview" data-preview>
+                <pre class="mock-calc" aria-hidden="true"> <span class="k">1</span>
+  47
++ 38
+----
+  85</pre>
+                <button class="btn primary" type="button" data-start>Iniciar demo</button>
+                <p class="demo-hint" data-status aria-live="polite">Se carga al iniciarla para no ralentizar la página.</p>
+                <noscript>
+                  <p class="demo-hint">Esta demo necesita JavaScript.</p>
+                </noscript>
+              </div>
+            </div>
+            <ul class="tags" aria-label="Tecnologías">
+              <li class="tag">TypeScript</li>
+              <li class="tag">Web Components</li>
+              <li class="tag">CSS Grid</li>
+              <li class="tag">Web Animations API</li>
+            </ul>
+            <details class="how">
+              <summary>Cómo está construido por dentro</summary>
+              <ul>
+                <li><b>Motor de estados puro:</b> Cada operación genera un <code>Step[]</code> inmutable con la
+                  cuadrícula visible, las celdas activas, las llevadas y la explicación de ese paso. La interfaz solo lo
+                  reproduce.</li>
+                <li><b>Cuadrícula alineada por posición:</b> CSS Grid con una columna por cifra (unidades, decenas,
+                  decimales), la Web Animations API resalta dígitos, sube llevadas y baja cifras en la división.</li>
+                <li><b>Reproductor:</b> Play, pausa, anterior, siguiente y velocidad son una máquina de
+                  estados sobre el índice del paso.</li>
+              </ul>
+            </details>
+          </article>
+          <article class="card demo" data-island="moto-akinator">
+            <h4>Motonator (Akinator de motos)</h4>
+            <p>Piensa en una moto y la adivina con el menor número posible de preguntas.</p>
+            <div class="demo-stage" data-stage>
+              <div class="demo-preview" data-preview>
+                <div class="mock-aki" aria-hidden="true">
+                  <p>¿Tiene más de 600 cc?</p>
+                  <div class="mock-answers"><span class="tag">Sí</span><span class="tag">Probablemente sí</span><span
+                      class="tag">No lo sé</span><span class="tag">Probablemente no</span><span class="tag">No</span>
+                  </div>
+                  <div class="mock-bar"><i></i></div>
+                </div>
+                <button class="btn primary" type="button" data-start>Iniciar demo</button>
+                <p class="demo-hint" data-status aria-live="polite">Se carga al iniciarla para no ralentizar la página.</p>
+                <noscript>
+                  <p class="demo-hint">Esta demo necesita JavaScript.</p>
+                </noscript>
+              </div>
+            </div>
+            <ul class="tags" aria-label="Tecnologías">
+              <li class="tag">TypeScript</li>
+              <li class="tag">Web Components</li>
+              <li class="tag">Teoría de la información</li>
+            </ul>
+            <details class="how">
+              <summary>Cómo está construido por dentro</summary>
+              <ul>
+                <li><b>Dataset propio:</b> +400 motos reales en JSON con tipo, cilindrada, carnet A2, cilindros,
+                  refrigeración, año y potencia. Cada pregunta es un atributo.</li>
+                <li><b>Pregunta por ganancia de información:</b> En cada turno se elige el atributo que divide las
+                  candidatas ponderadas lo más cerca posible de la moto a adivinar, en lugar de seguir un árbol fijo.</li>
+                <li><b>Tolerante a errores:</b> Las cinco respuestas ajustan pesos sin eliminar motos de golpe, así un
+                  fallo no rompe la partida. La certeza sale del peso de la candidata líder frente al resto.</li>
+              </ul>
+            </details>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="stack" aria-labelledby="h-stack">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-stack">Stack tecnológico</h2>
+          <p>Las herramientas que uso a diario.</p>
+        </div>
+        <div class="stack">
+          <div class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="14" rx="2" />
+              <path d="M8 21h8M12 18v3" />
+            </svg>
+            <h3>Frontend</h3>
+            <ul>
+              <li>TypeScript<span>5.x</span></li>
+              <li>HTML5<span>Semántico</span></li>
+              <li>Next.js<span>App Router</span></li>
+              <li>CSS3<span>Grid</span></li>
+            </ul>
+          </div>
+          <div class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <ellipse cx="12" cy="6" rx="8" ry="3" />
+              <path d="M4 6v6c0 1.7 3.6 3 8 3s8-1.3 8-3V6M4 12v6c0 1.7 3.6 3 8 3s8-1.3 8-3v-6" />
+            </svg>
+            <h3>Backend</h3>
+            <ul>
+              <li>Java<span>21 LTS</span></li>
+              <li>C#<span>14 (.NET 10 LTS)</span></li>
+              <li>MySQL<span>8.4 LTS</span></li>
+              <li>REST<span>APIs</span></li>
+            </ul>
+          </div>
+          <div class="card"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+              stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16" />
+            </svg>
+            <h3>DevOps y herramientas</h3>
+            <ul>
+              <li>Docker<span>Compose</span></li>
+              <li>GitHub Actions<span>CI/CD</span></li>
+              <li>Postman<span>Testing de APIs</span></li>
+              <li>Git<span>Flujo por ramas</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="radar" aria-labelledby="h-radar">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-radar">Radar tecnológico</h2>
+          <p>Actualidad diaria sobre IA, ciberseguridad y desarrollo.</p>
+        </div>
+        <div class="news-grid" id="news-grid" aria-live="polite" aria-busy="true">
+          <div class="card news-card sk" aria-hidden="true">
+            <div class="news-cover"></div>
+            <div class="news-body"><span class="bar w1"></span><span class="bar"></span><span class="bar w2"></span>
+            </div>
+            <div class="news-meta"><span>…</span></div>
+          </div>
+          <div class="card news-card sk" aria-hidden="true">
+            <div class="news-cover"></div>
+            <div class="news-body"><span class="bar w1"></span><span class="bar"></span><span class="bar w2"></span>
+            </div>
+            <div class="news-meta"><span>…</span></div>
+          </div>
+          <div class="card news-card sk" aria-hidden="true">
+            <div class="news-cover"></div>
+            <div class="news-body"><span class="bar w1"></span><span class="bar"></span><span class="bar w2"></span>
+            </div>
+            <div class="news-meta"><span>…</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="trayectoria" aria-labelledby="h-exp">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-exp">Trayectoria</h2>
+          <p>Mis estudios y profesión.</p>
+        </div>
+        <ol class="tl">
+          <li><time>Actualidad</time>
+            <h3>Full Stack Developer <em>· Intec Cybersecurity</em></h3>
+            <ul>
+              <li>Empecé con contrato de prácticas y conseguí ganarme el sitio demostrando capacidades.</li>
+              <li>Implementación de cambios en las apps de la Intranet y refactorización de código en C#.</li>
+              <li>Aprendiendo a usar herramientas de IA de forma profesional en entorno empresarial.</li>
+            </ul>
+          </li>
+          <li><time>Actualidad</time>
+            <h3>Ciberseguridad en entornos de la información <em>· CIFP FRANCESC DE BORJA MOLL</em></h3>
+            <ul>
+              <li>Auditoría de seguridad, pentesting y análisis de vulnerabilidades en sistemas y web.</li>
+              <li>Análisis forense digital, respuesta ante incidentes y monitorización de redes.</li>
+              <li>Bastionado de servidores y aplicación de desarrollo seguro.</li>
+            </ul>
+          </li>
+          <li><time>2024 – 2026</time>
+            <h3>Técnico superior en Desarrollo de Aplicaciones Multiplataforma <em>· IES SON FERRER</em></h3>
+            <ul>
+              <li>Desarrollo de aplicaciones multiplataforma y de escritorio con Java, C# y Flutter.</li>
+              <li>Diseño, modelado y gestión de bases de datos tanto relacionales como no relacionales.</li>
+              <li>Creación y consumo de APIs REST, control de versiones con Git y trabajo en equipo.</li>
+            </ul>
+          </li>
+          <li><time>2022 – 2024</time>
+            <h3>Técnico en Sistemas Microinformáticos y Redes <em>· IES POLITÈCNIC</em></h3>
+            <ul>
+              <li>Administración de sistemas operativos Linux y Windows Server, y servicios en red.</li>
+              <li>Configuración de redes locales, direccionamiento IP y entornos de virtualización.</li>
+              <li>Base sólida de sistemas e infraestructura aplicada hoy a contenedores y despliegue.</li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="filosofia" aria-labelledby="h-filo">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-filo">Dale un uso profesional a la IA</h2>
+          <p>Es una herramienta de ingeniería más: aporta velocidad cuando hay método, control y seguridad.</p>
+        </div>
+        <div class="filo">
+          <div class="own">
+            <div>
+              <h3>Diseño y refactorización</h3>
+              <p>Antes de escribir o modificar código, la IA es útil para contrastar arquitecturas, 
+                comprender sistemas heredados y detectar fallos de planteamiento. Las decisiones 
+                técnicas quedan documentadas en el repositorio para que el proyecto siga siendo mantenible 
+                cuando la conversación ya no esté.</p>
+            </div>
+            <div>
+              <h3>Depuración verificable</h3>
+              <p>Para resolver incidencias de forma eficaz se aportan síntomas, logs y contexto real del 
+                entorno, evitando sesgar la respuesta con suposiciones. Iterar rápido solo compensa si cada 
+                fallo se reproduce primero y cada arreglo se valida con pruebas antes de integrarlo.</p>
+            </div>
+          </div>
+          <div class="quotes">
+            <figure class="quote">
+              <blockquote>
+                <p>«La agilidad en el desarrollo nunca está por encima de la confidencialidad.»</p>
+              </blockquote>
+            </figure>
+            <figure class="quote">
+              <blockquote>
+                <p>«La IA acelera la ejecución, pero no asume responsabilidades. Todo código generado requiere criterio técnico.»</p>
+              </blockquote>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="contact" aria-labelledby="h-contact">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="h-contact">Un poco sobre mí</h2>
+        </div>
+        <div class="about">
+          <p>Soy Sergio Perelló Picornell, desarrollador Full Stack y estudiante de ciberseguridad de 22 años, nacido en Mallorca. Desde siempre 
+            me ha encantado curiosear y entender cómo funcionan las cosas. Para mí, cada reto es una buena excusa para seguir aprendiendo.</p>
+          <p>Me motiva ver que lo que programo tiene un impacto real y sirve en el día a día. Picando código soy bastante metódico y ordenado, 
+            pero siempre intentando aportar ese lado creativo que llevo conmigo desde pequeño. Además, haber trabajado varias temporadas en el 
+            sector hotelero me enseñó a mantener la calma bajo presión y a coordinarme rápido con cualquier equipo.</p>
+          <p>En el trato diario me considero alguien cercano, risueño y al que le gusta que haya buen ambiente a su alrededor. Cuando cierro el 
+            ordenador, suelo dedicar mi tiempo libre a hacer deporte, pasar tiempo con mi pareja y familia, salir a dar una vuelta en moto o 
+            cacharrear con cualquier cosa que pueda desmontar.</p>
+        </div>
+        <div class="social">
+          <a class="btn" href="https://github.com/sergiopedev" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="https://linkedin.com/in/sergio-perelló-picornell" target="_blank" rel="noopener">LinkedIn</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">Made with ♥ by Sergio Perelló</div>
+  </footer>
+
+  <script type="module" src="/src/main.ts"></script>
+</body>
+
+</html>

@@ -1,0 +1,21 @@
+{
+  "name": "portfolio",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --experimental-strip-types --test src/components/visual-calculator/engine/engine.test.ts src/components/moto-akinator/engine/engine.test.ts server/news-core.test.ts",
+    "build:server": "esbuild server/news-server.ts --bundle --platform=node --format=esm --target=node18 --outfile=dist-server/news-server.mjs",
+    "build:data": "node --experimental-strip-types scripts/build-motos.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "esbuild": "^0.24.0",
+    "typescript": "^5.6.3",
+    "vite": "^6.0.0"
+  }
+}

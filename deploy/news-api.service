@@ -1,0 +1,17 @@
+# /etc/systemd/system/news-api.service
+# Build: npm run build:server  → copiar dist-server/news-server.mjs a /opt/news-api/
+[Unit]
+Description=API de noticias del portfolio
+After=network-online.target
+
+[Service]
+ExecStart=/usr/bin/node /opt/news-api/news-server.mjs
+Environment=PORT=8787
+Restart=always
+User=www-data
+NoNewPrivileges=true
+ProtectSystem=strict
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

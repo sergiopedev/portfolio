@@ -1,0 +1,412 @@
+# marca|modelo|tipo|cc|a2|cilindros|refrigeración|uso|año|cv
+# tipo: N Naked · D Deportiva · T Trail/Adventure · C Custom/Cruiser · S Scooter · E Enduro/Cross · R Touring
+#       F Café Racer · V Neo-retro · M Supermotard · X Trial
+# a2: 1 = ya es A2 de serie o existe versión oficial limitada a 35 kW · 0 = no
+# refrigeración: L líquida · A aire (incluye aire/aceite) · M mixta (aire + líquido) · E eléctrica
+# uso: c ciudad · m mixto · r carretera · v viajes · o offroad · p circuito
+# año = lanzamiento aproximado del modelo · cv = potencia aproximada (redondeada)
+Honda|CB125R|N|125|1|1|L|c|2018|15
+Honda|CB125F|N|125|1|1|A|c|2015|11
+Honda|CB300R|N|286|1|1|L|c|2018|31
+Honda|CB500F|N|471|1|2|L|m|2013|47
+Honda|CB500X|T|471|1|2|L|v|2013|47
+Honda|CBR500R|D|471|1|2|L|m|2013|47
+Honda|CB650F|N|649|1|4|L|m|2014|87
+Honda|CB650R|N|649|1|4|L|m|2019|95
+Honda|CBR650R|D|649|1|4|L|r|2019|95
+Honda|CB750 Hornet|N|755|1|2|L|m|2023|92
+Honda|CB1000 Hornet|N|1000|0|4|L|r|2024|157
+Honda|CB1000R|N|998|0|4|L|r|2018|145
+Honda|CBR125R|D|125|1|1|L|m|2004|15
+Honda|CBR600RR|D|599|0|4|L|p|2003|120
+Honda|CBR1000RR-R Fireblade|D|1000|0|4|L|p|2020|217
+Honda|Hornet 600|N|599|0|4|L|m|1998|102
+Honda|CBF600|N|599|0|4|L|m|2004|78
+Honda|XL750 Transalp|T|755|1|2|L|v|2023|92
+Honda|Transalp 650|T|647|0|2|L|v|2000|52
+Honda|Transalp 700|T|680|0|2|L|v|2008|60
+Honda|Africa Twin|T|1084|0|2|L|v|2016|102
+Honda|CRF300L|E|286|1|1|L|o|2021|27
+Honda|CRF300 Rally|T|286|1|1|L|v|2021|27
+Honda|CRF450RL|E|449|0|1|L|o|2019|40
+Honda|CRF250R|E|249|0|1|L|o|2004|40
+Honda|CRF450R|E|449|0|1|L|o|2002|60
+Honda|NC750X|T|745|1|2|L|v|2014|58
+Honda|VFR800F|R|782|0|4|L|v|2014|106
+Honda|Varadero 1000|T|996|0|2|L|v|1999|100
+Honda|Deauville 700|R|680|0|2|L|v|2006|60
+Honda|X-ADV|S|745|0|2|L|m|2017|58
+Honda|Forza 125|S|125|1|1|L|c|2015|15
+Honda|Forza 350|S|330|1|1|L|m|2021|29
+Honda|Forza 750|S|745|0|2|L|v|2021|58
+Honda|SH125i|S|125|1|1|L|c|2001|12
+Honda|SH350i|S|330|1|1|L|m|2021|29
+Honda|SH Mode 125|S|125|1|1|L|c|2013|12
+Honda|PCX125|S|125|1|1|L|c|2010|12
+Honda|ADV350|S|330|1|1|L|m|2022|29
+Honda|Lead 125|S|125|1|1|L|c|2008|12
+Honda|Integra 750|S|745|0|2|L|m|2012|55
+Honda|Silver Wing 600|S|582|0|2|L|v|2001|50
+Honda|Rebel 500|C|471|1|2|L|m|2017|47
+Honda|Rebel 1100|C|1084|0|2|L|m|2021|87
+Honda|Shadow 750|C|745|1|2|L|m|1998|45
+Honda|Gold Wing|R|1833|0|6|L|v|1975|126
+Honda|NT1100|R|1084|0|2|L|v|2022|102
+Honda|Monkey 125|V|125|1|1|A|c|2018|9
+Honda|Super Cub C125|S|125|1|1|A|c|2018|9
+Honda|ST125 Dax|V|125|1|1|A|c|2022|9
+Yamaha|MT-125|N|125|1|1|L|c|2014|15
+Yamaha|MT-03|N|321|1|2|L|c|2016|42
+Yamaha|MT-07|N|689|1|2|L|m|2014|73
+Yamaha|MT-09|N|890|0|3|L|r|2013|119
+Yamaha|MT-10|N|998|0|4|L|r|2016|166
+Yamaha|XSR125|V|125|1|1|L|c|2021|15
+Yamaha|XSR700|V|689|1|2|L|m|2016|73
+Yamaha|XSR900|V|890|0|3|L|m|2016|119
+Yamaha|YZF-R125|D|125|1|1|L|m|2008|15
+Yamaha|YZF-R3|D|321|1|2|L|m|2015|42
+Yamaha|YZF-R7|D|689|1|2|L|r|2021|73
+Yamaha|YZF-R6|D|599|0|4|L|p|1999|118
+Yamaha|YZF-R1|D|998|0|4|L|p|1998|200
+Yamaha|Tracer 7|R|689|1|2|L|v|2016|73
+Yamaha|Tracer 9 GT|R|890|0|3|L|v|2015|119
+Yamaha|Ténéré 700|T|689|1|2|L|v|2019|73
+Yamaha|Super Ténéré 1200|T|1199|0|2|L|v|2010|112
+Yamaha|XT660Z Ténéré|T|660|1|1|L|v|2008|48
+Yamaha|TMAX|S|562|1|2|L|m|2001|48
+Yamaha|XMAX 125|S|125|1|1|L|c|2006|15
+Yamaha|XMAX 300|S|292|1|1|L|m|2017|28
+Yamaha|X-Max 250|S|249|1|1|L|c|2005|21
+Yamaha|NMAX 125|S|125|1|1|L|c|2015|15
+Yamaha|Majesty 400|S|395|1|1|L|m|2004|34
+Yamaha|D'elight 125|S|125|1|1|A|c|2019|9
+Yamaha|Zuma 125|S|125|1|1|L|c|2009|12
+Yamaha|YBR125|N|125|1|1|A|c|2005|10
+Yamaha|SR400|V|399|1|1|A|m|1978|24
+Yamaha|XJR1300|V|1251|0|4|A|m|1998|98
+Yamaha|XJ6|N|600|1|4|L|m|2009|78
+Yamaha|Diversion XJ6|R|600|1|4|L|v|2009|78
+Yamaha|FZ1 Fazer|N|998|0|4|L|m|2006|150
+Yamaha|TDM900|R|897|0|2|L|v|2002|86
+Yamaha|FJR1300|R|1298|0|4|L|v|2001|146
+Yamaha|XV950 Bolt|C|942|0|2|A|m|2014|52
+Yamaha|Drag Star 650|C|649|1|2|L|m|1997|40
+Yamaha|Dragstar 1100|C|1063|0|2|A|m|1996|60
+Yamaha|Midnight Star 1300|C|1304|0|2|A|m|2007|70
+Yamaha|WR450F|E|450|0|1|L|o|2003|60
+Yamaha|YZ450F|E|450|0|1|L|o|2003|63
+Yamaha|YZ250F|E|250|0|1|L|o|2001|45
+Yamaha|WR125R|E|125|1|1|L|o|2009|15
+Kawasaki|Z125|N|125|1|1|L|c|2019|15
+Kawasaki|Z400|N|399|1|2|L|c|2019|45
+Kawasaki|Z500|N|451|1|2|L|m|2024|47
+Kawasaki|Z650|N|649|1|2|L|m|2017|68
+Kawasaki|Z650RS|V|649|1|2|L|m|2022|68
+Kawasaki|Z750|N|748|0|4|L|r|2004|106
+Kawasaki|Z900|N|948|1|4|L|r|2017|125
+Kawasaki|Z900RS|V|948|0|4|L|m|2018|111
+Kawasaki|Z H2|N|998|0|4|L|r|2020|200
+Kawasaki|Z1000|N|1043|0|4|L|r|2003|142
+Kawasaki|ER-6n|N|649|1|2|L|m|2006|72
+Kawasaki|ER-5|N|498|1|2|L|m|1996|50
+Kawasaki|Ninja 125|D|125|1|1|L|m|2019|15
+Kawasaki|Ninja 400|D|399|1|2|L|m|2018|45
+Kawasaki|Ninja 500|D|451|1|2|L|m|2024|47
+Kawasaki|Ninja 650|D|649|1|2|L|m|2017|68
+Kawasaki|Ninja ZX-4RR|D|399|0|4|L|r|2023|77
+Kawasaki|Ninja ZX-6R|D|636|0|4|L|p|1995|130
+Kawasaki|Ninja ZX-10R|D|998|0|4|L|p|2004|203
+Kawasaki|Ninja H2|D|998|0|4|L|p|2015|231
+Kawasaki|ZZR1400|D|1441|0|4|L|v|2006|200
+Kawasaki|Ninja 1000SX|R|1043|0|4|L|v|2011|141
+Kawasaki|Versys 650|R|649|1|2|L|v|2007|68
+Kawasaki|Versys 1000|R|1043|0|4|L|v|2012|120
+Kawasaki|Versys-X 300|T|296|1|2|L|v|2017|40
+Kawasaki|KLE500|T|498|1|2|L|v|1991|45
+Kawasaki|Vulcan S|C|649|1|2|L|m|2015|61
+Kawasaki|Vulcan 900 Classic|C|903|1|2|L|m|2006|50
+Kawasaki|Eliminator 500|C|451|1|2|L|m|2024|45
+Kawasaki|W800|V|773|0|2|A|m|2011|52
+Kawasaki|KLX230|E|233|1|1|A|o|2020|19
+Kawasaki|KX250|E|249|0|1|L|o|2005|45
+Kawasaki|KX450|E|449|0|1|L|o|2006|63
+Suzuki|GSX-S125|N|125|1|1|L|c|2017|15
+Suzuki|GSX-R125|D|125|1|1|L|m|2017|15
+Suzuki|GSX250R|D|248|1|2|L|m|2017|25
+Suzuki|GSX-8S|N|776|1|2|L|m|2023|83
+Suzuki|GSX-8R|D|776|1|2|L|r|2024|83
+Suzuki|GSX-S750|N|749|0|4|L|r|2017|114
+Suzuki|GSX-S1000|N|999|0|4|L|r|2015|152
+Suzuki|GSX-S1000GX|R|999|0|4|L|v|2024|152
+Suzuki|Katana|N|999|0|4|L|r|2019|150
+Suzuki|Hayabusa|D|1340|0|4|L|r|1999|190
+Suzuki|GSX-R600|D|599|0|4|L|p|1992|125
+Suzuki|GSX-R750|D|750|0|4|L|p|1985|148
+Suzuki|GSX-R1000|D|999|0|4|L|p|2001|202
+Suzuki|V-Strom 250|T|248|1|2|L|v|2017|26
+Suzuki|V-Strom 650|T|645|1|2|L|v|2004|70
+Suzuki|V-Strom 800DE|T|776|1|2|L|v|2023|84
+Suzuki|V-Strom 1050|T|1037|0|2|L|v|2020|106
+Suzuki|DL1000 V-Strom|T|996|0|2|L|v|2002|98
+Suzuki|SV650|N|645|1|2|L|m|1999|76
+Suzuki|Gladius|N|645|1|2|L|m|2009|72
+Suzuki|Bandit 650|N|656|1|4|L|m|2005|78
+Suzuki|Bandit 1250|N|1255|0|4|L|m|2007|98
+Suzuki|GS500|N|487|1|2|A|m|1989|46
+Suzuki|Burgman 125|S|125|1|1|L|c|2007|12
+Suzuki|Burgman 400|S|400|1|1|L|m|2006|29
+Suzuki|Burgman 650|S|638|0|2|L|v|2003|55
+BMW|G 310 R|N|313|1|1|L|c|2016|34
+BMW|G 310 GS|T|313|1|1|L|m|2017|34
+BMW|F 650 GS|T|652|1|1|L|v|1993|48
+BMW|G 650 GS|T|652|1|1|L|m|2011|48
+BMW|F 700 GS|T|798|1|2|L|v|2012|75
+BMW|F 750 GS|T|853|1|2|L|v|2018|77
+BMW|F 800 GS|T|798|1|2|L|v|2008|85
+BMW|F 850 GS|T|853|1|2|L|v|2018|95
+BMW|F 900 GS|T|895|0|2|L|v|2024|105
+BMW|F 800 R|N|798|1|2|L|m|2009|90
+BMW|F 900 R|N|895|1|2|L|m|2020|105
+BMW|F 900 XR|R|895|1|2|L|v|2020|105
+BMW|R 1200 GS|T|1170|0|2|M|v|2004|105
+BMW|R 1250 GS|T|1254|0|2|M|v|2019|136
+BMW|R 1300 GS|T|1300|0|2|M|v|2023|145
+BMW|R 1200 R|N|1170|0|2|M|m|2006|109
+BMW|R 1250 R|N|1254|0|2|M|m|2019|136
+BMW|R 1200 RT|R|1170|0|2|M|v|2005|110
+BMW|R 1250 RT|R|1254|0|2|M|v|2019|136
+BMW|R 1250 RS|R|1254|0|2|M|r|2019|136
+BMW|R nineT|V|1170|0|2|M|m|2014|110
+BMW|R 18|C|1802|0|2|A|m|2020|91
+BMW|K 1600 GT|R|1649|0|6|L|v|2011|160
+BMW|S 1000 RR|D|999|0|4|L|p|2009|207
+BMW|S 1000 R|N|999|0|4|L|r|2014|165
+BMW|S 1000 XR|R|999|0|4|L|v|2015|165
+BMW|M 1000 RR|D|999|0|4|L|p|2021|212
+BMW|C 400 X|S|350|1|1|L|c|2019|34
+BMW|C 400 GT|S|350|1|1|L|m|2019|34
+BMW|CE 04|S|0|1|0|E|c|2022|42
+KTM|125 Duke|N|125|1|1|L|c|2011|15
+KTM|200 Duke|N|200|1|1|L|c|2012|25
+KTM|390 Duke|N|373|1|1|L|c|2013|44
+KTM|690 Duke|N|690|0|1|L|m|2008|70
+KTM|790 Duke|N|799|1|2|L|m|2018|105
+KTM|890 Duke|N|889|1|2|L|m|2021|115
+KTM|990 Duke|N|947|0|2|L|r|2024|123
+KTM|1290 Super Duke R|N|1301|0|2|L|r|2014|180
+KTM|1390 Super Duke R|N|1350|0|2|L|r|2024|190
+KTM|RC 125|D|125|1|1|L|m|2014|15
+KTM|RC 390|D|373|1|1|L|m|2014|44
+KTM|RC8|D|1195|0|2|L|p|2008|150
+KTM|390 Adventure|T|373|1|1|L|m|2020|44
+KTM|790 Adventure|T|799|1|2|L|v|2019|95
+KTM|890 Adventure|T|889|1|2|L|v|2021|105
+KTM|990 Adventure|T|999|0|2|L|v|2006|98
+KTM|1190 Adventure|T|1195|0|2|L|v|2013|150
+KTM|1290 Super Adventure|T|1301|0|2|L|v|2015|160
+KTM|690 Enduro R|E|693|0|1|L|o|2008|74
+KTM|690 SMC R|M|693|0|1|L|m|2008|74
+KTM|125 EXC|E|125|1|1|L|o|2005|30
+KTM|250 EXC-F|E|249|0|1|L|o|2007|45
+KTM|300 EXC TPI|E|293|0|1|L|o|2018|50
+KTM|350 EXC-F|E|350|0|1|L|o|2011|55
+KTM|450 EXC-F|E|449|0|1|L|o|2003|63
+KTM|500 EXC-F|E|510|0|1|L|o|2012|63
+KTM|250 SX-F|E|250|0|1|L|o|2006|50
+KTM|450 SX-F|E|449|0|1|L|o|2007|63
+Husqvarna|Svartpilen 125|V|125|1|1|L|c|2020|15
+Husqvarna|Svartpilen 401|V|373|1|1|L|c|2018|44
+Husqvarna|Svartpilen 801|V|799|1|2|L|m|2024|105
+Husqvarna|Vitpilen 401|F|373|1|1|L|c|2018|44
+Husqvarna|Vitpilen 701|F|692|0|1|L|m|2018|75
+Husqvarna|701 Enduro|E|692|0|1|L|o|2016|74
+Husqvarna|701 Supermoto|M|692|0|1|L|m|2016|74
+Husqvarna|Norden 901|T|889|1|2|L|v|2022|105
+Husqvarna|FE 501|E|510|0|1|L|o|2014|63
+Husqvarna|TE 300i|E|293|0|1|L|o|2018|50
+Husqvarna|FC 450|E|450|0|1|L|o|2014|63
+GasGas|EC 250F|E|250|0|1|L|o|2021|45
+GasGas|EC 300|E|293|0|1|L|o|2021|50
+GasGas|EC 450F|E|450|0|1|L|o|2021|63
+GasGas|MC 450F|E|450|0|1|L|o|2021|63
+GasGas|ES 700|E|693|0|1|L|o|2023|74
+GasGas|SM 700|M|693|0|1|L|m|2023|74
+GasGas|TXT 300|X|294|0|1|L|o|2021|20
+Ducati|Monster|N|937|1|2|L|m|1993|111
+Ducati|Monster SP|N|937|1|2|L|m|2023|111
+Ducati|Monster 696|N|696|1|2|A|m|2008|80
+Ducati|Monster 821|N|821|1|2|L|m|2014|112
+Ducati|Monster 1200|N|1198|0|2|L|r|2014|147
+Ducati|Hypermotard 698 Mono|M|659|0|1|L|m|2024|77
+Ducati|Hypermotard 821|M|821|1|2|L|m|2013|110
+Ducati|Hypermotard 950|M|937|0|2|L|m|2019|114
+Ducati|Streetfighter V2|N|955|0|2|L|r|2022|153
+Ducati|Streetfighter V4|N|1103|0|4|L|r|2020|208
+Ducati|Panigale V2|D|955|0|2|L|p|2020|155
+Ducati|Panigale V4|D|1103|0|4|L|p|2018|215
+Ducati|Panigale 899|D|898|0|2|L|p|2013|148
+Ducati|Panigale 959|D|955|0|2|L|p|2016|157
+Ducati|SuperSport 950|D|937|0|2|L|r|2017|110
+Ducati|Multistrada 950|T|937|0|2|L|v|2017|113
+Ducati|Multistrada V2|T|937|0|2|L|v|2022|113
+Ducati|Multistrada V4|T|1158|0|4|L|v|2021|170
+Ducati|Multistrada 1200|T|1198|0|2|L|v|2010|150
+Ducati|DesertX|T|937|0|2|L|o|2022|110
+Ducati|Diavel V4|C|1158|0|4|L|m|2023|168
+Ducati|XDiavel|C|1262|0|2|L|m|2016|160
+Ducati|Scrambler Icon|V|803|1|2|A|m|2015|73
+Ducati|Scrambler Full Throttle|V|803|1|2|A|m|2015|73
+Ducati|Scrambler Nightshift|V|803|1|2|A|m|2021|73
+Ducati|Scrambler Café Racer|F|803|1|2|A|m|2017|73
+Ducati|Scrambler 1100|V|1079|0|2|A|m|2018|86
+Triumph|Street Triple 765|N|765|1|3|L|r|2007|120
+Triumph|Street Triple 675|N|675|1|3|L|r|2007|105
+Triumph|Speed Triple 1200 RS|N|1160|0|3|L|r|1994|180
+Triumph|Speed Twin 900|V|900|1|2|L|m|2019|65
+Triumph|Speed Twin 1200|V|1200|0|2|L|m|2019|100
+Triumph|Street Twin|V|900|1|2|L|m|2016|65
+Triumph|Bonneville T100|V|900|1|2|L|m|2016|65
+Triumph|Bonneville T120|V|1200|0|2|L|m|2016|80
+Triumph|Scrambler 900|V|900|1|2|L|m|2017|65
+Triumph|Scrambler 1200 XE|V|1200|0|2|L|o|2019|90
+Triumph|Thruxton RS|F|1200|0|2|L|r|2004|105
+Triumph|Bobber|C|1200|0|2|L|m|2017|77
+Triumph|Speedmaster|C|1200|0|2|L|m|2018|77
+Triumph|Rocket 3|C|2458|0|3|L|m|2019|167
+Triumph|Trident 660|N|660|1|3|L|m|2021|81
+Triumph|Tiger 660 Sport|T|660|1|3|L|v|2022|81
+Triumph|Tiger 800|T|800|1|3|L|v|2011|95
+Triumph|Tiger 850 Sport|T|888|1|3|L|v|2021|85
+Triumph|Tiger 900|T|888|1|3|L|v|2020|106
+Triumph|Tiger 1200|T|1160|0|3|L|v|2018|150
+Triumph|Tiger Explorer 1200|T|1215|0|3|L|v|2012|137
+Triumph|Daytona 675|D|675|0|3|L|p|2006|128
+Triumph|Sprint ST|R|1050|0|3|L|v|1999|125
+Harley-Davidson|Iron 883|C|883|0|2|A|m|2009|50
+Harley-Davidson|Sportster 1200 Custom|C|1202|0|2|A|m|2004|67
+Harley-Davidson|Forty-Eight|C|1202|0|2|A|m|2010|67
+Harley-Davidson|Sportster S|C|1252|0|2|L|m|2021|121
+Harley-Davidson|Nightster|C|975|0|2|L|m|2022|90
+Harley-Davidson|Street 750|C|749|1|2|L|m|2014|55
+Harley-Davidson|V-Rod|C|1250|0|2|L|m|2002|125
+Harley-Davidson|Fat Boy|C|1868|0|2|A|m|1990|94
+Harley-Davidson|Fat Bob|C|1868|0|2|A|m|2018|94
+Harley-Davidson|Street Bob|C|1868|0|2|A|m|2018|94
+Harley-Davidson|Low Rider S|C|1868|0|2|A|m|2020|94
+Harley-Davidson|Heritage Classic|C|1868|0|2|A|m|2018|94
+Harley-Davidson|Breakout|C|1868|0|2|A|m|2013|94
+Harley-Davidson|Road King|R|1868|0|2|A|v|1994|94
+Harley-Davidson|Road Glide|R|1868|0|2|A|v|1998|94
+Harley-Davidson|Street Glide|R|1868|0|2|A|v|2006|94
+Harley-Davidson|Pan America 1250|T|1252|0|2|L|v|2021|150
+Indian|Scout|C|1133|0|2|L|m|2015|100
+Indian|Scout Bobber|C|1133|0|2|L|m|2017|100
+Indian|FTR|N|1203|0|2|L|m|2019|120
+Indian|Challenger|R|1768|0|2|L|v|2020|122
+Royal Enfield|Classic 350|V|349|1|1|A|m|2021|20
+Royal Enfield|Bullet 350|V|349|1|1|A|m|2023|20
+Royal Enfield|Meteor 350|C|349|1|1|A|m|2020|20
+Royal Enfield|Hunter 350|V|349|1|1|A|c|2022|20
+Royal Enfield|Himalayan 411|T|411|1|1|A|m|2016|24
+Royal Enfield|Himalayan 450|T|452|1|1|L|v|2024|40
+Royal Enfield|Scram 411|T|411|1|1|A|m|2022|24
+Royal Enfield|Guerrilla 450|N|452|1|1|L|c|2024|40
+Royal Enfield|Interceptor 650|V|648|1|2|A|m|2018|47
+Royal Enfield|Continental GT 650|F|648|1|2|A|m|2018|47
+Royal Enfield|Super Meteor 650|C|648|1|2|A|m|2023|47
+Royal Enfield|Shotgun 650|C|648|1|2|A|m|2024|47
+Royal Enfield|Bear 650|V|648|1|2|A|m|2025|47
+Aprilia|RS 125|D|125|1|1|L|m|2018|15
+Aprilia|RS 457|D|457|1|2|L|m|2024|47
+Aprilia|RS 660|D|659|1|2|L|r|2020|100
+Aprilia|Tuono 660|N|659|1|2|L|m|2021|95
+Aprilia|Tuono V4|N|1077|0|4|L|r|2011|175
+Aprilia|RSV4|D|1099|0|4|L|p|2009|217
+Aprilia|Tuareg 660|T|659|1|2|L|v|2022|80
+Aprilia|SX 125|M|125|1|1|L|c|2018|15
+Aprilia|RX 125|E|125|1|1|L|o|2018|15
+Aprilia|Shiver 750|N|749|0|2|L|m|2007|95
+Aprilia|Dorsoduro 750|M|749|0|2|L|m|2008|92
+Aprilia|SR Max 300|S|278|1|1|L|m|2011|22
+Vespa|Primavera 50|S|49|1|1|A|c|2013|3
+Vespa|Primavera 125|S|125|1|1|A|c|2013|12
+Vespa|Sprint 125|S|125|1|1|A|c|2014|12
+Vespa|LX 125|S|125|1|1|A|c|2005|10
+Vespa|GTS 300|S|278|1|1|L|m|2008|24
+Piaggio|Liberty 125|S|125|1|1|A|c|2010|11
+Piaggio|Beverly 300|S|278|1|1|L|m|2002|25
+Piaggio|Beverly 400|S|400|1|1|L|m|2021|35
+Piaggio|Zip 50|S|49|1|1|A|c|1995|3
+Moto Guzzi|V7 Stone|V|853|1|2|A|m|1967|65
+Moto Guzzi|V9 Bobber|C|853|1|2|A|m|2016|55
+Moto Guzzi|V9 Roamer|C|853|1|2|A|m|2016|55
+Moto Guzzi|V85 TT|T|853|1|2|A|v|2019|80
+Moto Guzzi|V100 Mandello|R|1042|0|2|L|v|2022|115
+MV Agusta|Brutale 800|N|798|0|3|L|r|2012|110
+MV Agusta|Brutale 1000 RR|N|998|0|4|L|r|2020|208
+MV Agusta|F3 800|D|798|0|3|L|p|2012|148
+MV Agusta|Dragster 800|N|798|0|3|L|m|2014|110
+MV Agusta|Superveloce 800|F|798|0|3|L|r|2020|148
+MV Agusta|Turismo Veloce 800|R|798|0|3|L|v|2014|110
+MV Agusta|Enduro Veloce|T|931|0|3|L|v|2023|124
+Benelli|TRK 502|T|500|1|2|L|v|2017|48
+Benelli|TRK 502 X|T|500|1|2|L|v|2018|48
+Benelli|TRK 702|T|698|1|2|L|v|2023|70
+Benelli|Leoncino 500|V|500|1|2|L|m|2017|48
+Benelli|Leoncino 800|V|754|1|2|L|m|2022|76
+Benelli|502C|C|500|1|2|L|m|2018|47
+Benelli|752S|N|754|1|2|L|m|2019|76
+Benelli|Imperiale 400|V|374|1|1|A|m|2019|21
+CFMoto|125 NK|N|125|1|1|L|c|2021|14
+CFMoto|300 NK|N|292|1|1|L|c|2022|34
+CFMoto|650 NK|N|649|1|2|L|m|2013|60
+CFMoto|800 NK|N|799|0|2|L|r|2023|100
+CFMoto|450 SR|D|449|0|2|L|m|2022|50
+CFMoto|650 MT|T|649|1|2|L|v|2018|60
+CFMoto|800 MT|T|799|0|2|L|v|2022|95
+Voge|125R|N|125|1|1|L|c|2021|14
+Voge|500 DS|T|471|1|2|L|v|2021|48
+Voge|525 DSX|T|494|1|2|L|v|2022|48
+Voge|650 DS|T|649|1|2|L|v|2021|70
+Kymco|Agility 125|S|125|1|1|A|c|2008|9
+Kymco|Downtown 350|S|321|1|1|L|v|2009|28
+Kymco|X-Town 300|S|278|1|1|L|m|2019|24
+Kymco|Xciting S 400|S|399|1|1|L|m|2018|34
+Kymco|AK 550|S|550|0|2|L|v|2017|52
+Kymco|Like 125|S|125|1|1|A|c|2014|9
+SYM|Symphony ST 125|S|125|1|1|A|c|2016|10
+SYM|Jet 14 125|S|125|1|1|A|c|2020|10
+SYM|Fiddle 125|S|125|1|1|A|c|2013|9
+SYM|Cruisym 300|S|278|1|1|L|m|2018|22
+SYM|Maxsym 400|S|399|1|1|L|m|2012|34
+Peugeot|Django 125|S|125|1|1|A|c|2014|10
+Peugeot|Kisbee 50|S|49|1|1|A|c|2011|3
+Peugeot|Speedfight 125|S|125|1|1|L|c|2017|12
+Mash|Seventy 125|V|125|1|1|A|c|2016|10
+Mash|Fifty|V|49|1|1|A|c|2016|3
+Mash|Five Hundred|V|400|1|1|A|m|2017|27
+Mash|Dirt Track 650|V|650|1|1|A|m|2018|40
+Brixton|Crossfire 500|V|486|1|2|L|m|2019|47
+Brixton|Crossfire 500 X|T|486|1|2|L|m|2019|47
+Rieju|MRT 50|M|49|1|1|L|c|2005|3
+Rieju|Marathon 125|M|125|1|1|L|m|2016|15
+Rieju|RS3 125|D|125|1|1|L|m|2019|15
+Rieju|NKD 125|N|125|1|1|L|c|2020|15
+Rieju|Aventura 500|T|500|1|2|L|v|2022|47
+Derbi|Senda DRD Pro 50|M|49|1|1|L|m|2005|3
+Montesa|Cota 4RT|X|300|0|1|L|o|2005|20
+Montesa|Cota 301RR|X|303|0|1|L|o|2014|20
+Sherco|300 SE Factory|E|293|0|1|L|o|2018|50
+Sherco|450 SEF Factory|E|450|0|1|L|o|2018|63
+Sherco|ST 300 Trial|X|294|0|1|L|o|2018|20
+Beta|RR 300 2T|E|293|0|1|L|o|2013|50
+Beta|RR 390 4T|E|386|0|1|L|o|2015|50
+Beta|RR 125 LC|E|125|1|1|L|o|2019|15
+Beta|RR 50 Motard|M|49|1|1|L|m|2005|3
+Beta|Xtrainer 300|E|293|0|1|L|o|2015|25
+Beta|EVO 300|X|293|0|1|L|o|2013|20
+Fantic|Caballero 700|V|689|1|2|L|m|2022|73
+Fantic|XMF 125|M|125|1|1|L|m|2019|15
+Fantic|XEF 250|E|249|0|1|L|o|2020|45
+Silence|S01|S|0|1|0|E|c|2019|9
+Zero|SR/F|N|0|0|0|E|r|2020|110

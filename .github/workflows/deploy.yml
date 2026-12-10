@@ -1,0 +1,43 @@
+﻿name: Deploy to Oracle Cloud
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies & build
+        run: |
+          npm ci
+          npm run build
+          npm run build:server
+
+      - name: Configure SSH
+        run: |
+          mkdir -p ~/.ssh
+          HOST=$(printf '%s' "${{ secrets.ORACLE_HOST }}" | tr -d '\r\n ')
+          printf '%s' "${{ secrets.SSH_PRIVATE_KEY }}" | tr -d '\r\n ' | base64 -d > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          ssh-keygen -yf ~/.ssh/deploy_key > /dev/null
+          ssh-keyscan -H "$HOST" >> ~/.ssh/known_hosts
+
+      - name: Deploy frontend & API to Oracle
+        run: |
+          HOST=$(printf '%s' "${{ secrets.ORACLE_HOST }}" | tr -d '\r\n ')
+          rsync -avz --delete -e "ssh -i ~/.ssh/deploy_key" dist/ ubuntu@"$HOST":/var/www/portfoliosergio/
+          scp -i ~/.ssh/deploy_key dist-server/news-server.mjs ubuntu@"$HOST":/opt/news-api/news-server.mjs
+          ssh -i ~/.ssh/deploy_key ubuntu@"$HOST" "sudo systemctl restart news-api"
